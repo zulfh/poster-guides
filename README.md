@@ -1,1 +1,1 @@
-# WPWM-Poster-Guide
+# poster-guides
